@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Kegiatan dan Pendaftaran Workshop Kampus</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Workshop Kampus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kegiatan.html">Kegiatan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pendaftaran.html">Pendaftaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                    <span class="badge bg-warning text-dark mb-2 fw-semibold">Pendaftaran Dibuka</span>
+                    <h1 class="display-5 fw-bold text-dark mb-3" id="greeting">Selamat Datang di Portal Workshop</h1>
+                    <p class="lead text-secondary">Tingkatkan keahlian digital, pemrograman, dan kreativitas Anda dengan mengikuti rangkaian workshop intensif bersama praktisi ahli.</p>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-4">
+                        <a href="kegiatan.html" class="btn btn-primary btn-lg px-4 me-md-2 text-white">Lihat Kegiatan</a>
+                        <a href="pendaftaran.html" class="btn btn-outline-primary btn-lg px-4">Daftar Sekarang</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 text-center">
+                    <img src="assets/workshop.jpeg" class="img-fluid rounded-3 shadow" alt="Ilustrasi Kegiatan Workshop Web Development">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container mt-2">
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <strong>Informasi Ringkas:</strong> Peserta dari kalangan mahasiswa memperoleh potongan biaya pendaftaran sebesar 20%!
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <div class="container mb-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="fw-bold mb-3">
+                    Informasi Tambahan Website
+                </h5>
+                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#infoWebsite" aria-expanded="false" aria-controls="infoWebsite">Tampilkan Informasi</button>
+                <div class="collapse mt-3" id="infoWebsite">
+                    <div class="card card-body bg-light">
+                        <h6 class="fw-bold">
+                            Tentang Portal Workshop Kampus
+                        </h6>
+                        <p class="mb-2">
+                            Website ini merupakan portal informasi workshop kampus yang menyediakan daftar kegiatan, detail workshop, dan simulasi pendaftaran peserta secara online.
+                        </p>
+                        <ul class="mb-0">
+                            <li>Menampilkan daftar workshop berdasarkan kategori.</li>
+                            <li>Menggunakan filter workshop berbasis JavaScript dan jQuery.</li>
+                            <li>Menyediakan simulasi pendaftaran workshop.</li>
+                            <li>Menghitung total biaya secara otomatis.</li>
+                            <li>Menggunakan Bootstrap untuk membuat tampilan responsif.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap">
+            <div>
+                <h2 class="fw-bold text-dark">Workshop Pilihan</h2>
+                <p class="text-muted">Program ringkas untuk meningkatkan keterampilan digital dasar Anda.</p>
+            </div>
+            <a href="kegiatan.html" class="btn btn-outline-secondary mt-2 mt-sm-0">Lihat Semua Kegiatan</a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-xl-4 col-md-6 col-sm-12">
+                <div class="card h-100 shadow-sm border-0 custom-card">
+                    <img src="assets/workshop_bio_in_tech.jfif" class="card-img-top" alt="Workshop Bio In Tech">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-primary text-white">Desain</span></div>
+                        <h5 class="card-title fw-bold text-dark">Bio In Tech</h5>
+                        <p class="card-text text-secondary flex-grow-1">Memahami prinsip-prinsip utama perancangan desain antarmuka dan optimasi pengalaman pengguna digital.</p>
+                        <a href="kegiatan.html" class="btn btn-sm btn-outline-primary mt-3 align-self-start">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-sm-12">
+                <div class="card h-100 shadow-sm border-0 custom-card">
+                    <img src="assets/workshop_game_development.jfif" class="card-img-top" alt="Workshop Game Development">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-success text-white">Pemrograman</span></div>
+                        <h5 class="card-title fw-bold text-dark">Game Development</h5>
+                        <p class="card-text text-secondary flex-grow-1">Membuat interaktivitas halaman web modern menggunakan event handling dinamis serta manipulasi struktur DOM.</p>
+                        <a href="kegiatan.html" class="btn btn-sm btn-outline-primary mt-3 align-self-start">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-sm-12">
+                <div class="card h-100 shadow-sm border-0 custom-card">
+                    <img src="assets/workshop_karya_tulis_ilmiah.jfif" class="card-img-top" alt="Workshop Karya Tulis Ilmiah">
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2"><span class="badge bg-warning text-dark">Lomba</span></div>
+                        <h5 class="card-title fw-bold text-dark">Karya Tulis Ilmiah</h5>
+                        <p class="card-text text-secondary flex-grow-1">Membangun arsitektur tampilan web yang adaptif dan responsif dengan memanfaatkan tata letak grid Bootstrap.</p>
+                        <a href="kegiatan.html" class="btn btn-sm btn-outline-primary mt-3 align-self-start">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 small">&copy; 2026 Portal Workshop Kampus. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

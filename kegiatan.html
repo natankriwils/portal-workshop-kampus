@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Workshop - Portal Workshop Kampus</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Workshop Kampus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="kegiatan.html">Kegiatan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pendaftaran.html">Pendaftaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Beranda</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Kegiatan</li>
+            </ol>
+        </nav>
+    </div>
+
+    <main class="container pb-5">
+        <div class="mb-4">
+            <h2 class="fw-bold text-dark">Daftar Workshop</h2>
+            <p class="text-muted">Pilih kategori untuk menyaring kegiatan secara instan tanpa memuat ulang halaman.</p>
+            
+            <div class="btn-group flex-wrap gap-2 mt-2" role="group" aria-label="Filter Kategori">
+                <button type="button" class="btn btn-primary active filter-btn" data-filter="all">Semua</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="desain">Desain</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="sosial">Sosial</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="pemrograman">Pemrograman</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="lomba">Lomba</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="ekonomi">Ekonomi</button>
+            </div>
+        </div>
+
+        <div class="row g-4" id="workshop-container">
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card desain">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_bio_in_tech.jfif" class="card-img-top" alt="Workshop Bio In Tech">
+                    <div class="card-body">
+                        <span class="badge bg-primary text-white mb-2">Desain</span>
+                        <h5 class="card-title fw-bold">Bio In Tech</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 14 Oktober 2026</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 30 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail1">Detail</button>
+                        <a href="pendaftaran.html?workshop=biointech" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail1">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Pembahasan berfokus pada visualisasi UI/UX aplikasi bidang sains hayati, perancangan diagram alur data medis, dan riset kebutuhan pengguna digital.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card sosial">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_public_speaking.jfif" class="card-img-top" alt="Workshop Public Speaking">
+                    <div class="card-body">
+                        <span class="badge bg-info text-white mb-2">Sosial</span>
+                        <h5 class="card-title fw-bold">Public Speaking</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 15 Juni 2026</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 25 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail5">Detail</button>
+                        <a href="pendaftaran.html?workshop=publicspeaking" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail5">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Seni komunikasi di depan publik, teknik mendesain slide presentasi yang menarik audiens, mengatasi rasa gugup, dan pitching ide proyek.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card pemrograman">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_game_development.jfif" class="card-img-top" alt="Workshop Game Development">
+                    <div class="card-body">
+                        <span class="badge bg-success text-white mb-2">Pemrograman</span>
+                        <h5 class="card-title fw-bold">Game Development</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 10 Mei 2026</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 25 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail2">Detail</button>
+                        <a href="pendaftaran.html?workshop=gamedevelopment" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail2">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Pembuatan game 2D sederhana menggunakan library Javascript / game engine ringan, implementasi event handling, dan penataan aset sprite audio visual.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card pemrograman">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_iot.jfif" class="card-img-top" alt="Workshop Internet Of Thing">
+                    <div class="card-body">
+                        <span class="badge bg-success text-white mb-2">Pemrograman</span>
+                        <h5 class="card-title fw-bold">Internet Of Thing</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 31 Agustus 2025</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 30 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail6">Detail</button>
+                        <a href="pendaftaran.html?workshop=iot" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail6">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Pengenalan komponen mikrokontroler sensor dasar, cara membaca data sensor secara real-time, dan menghubungkannya ke dasbor cloud internet.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card lomba">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_karya_tulis_ilmiah.jfif" class="card-img-top" alt="Workshop Karya Tulis Ilmiah">
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark mb-2">Lomba</span>
+                        <h5 class="card-title fw-bold">Karya Tulis Ilmiah</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 30 Mei 2026</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 35 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail3">Detail</button>
+                        <a href="pendaftaran.html?workshop=karya_tulis_ilmiah" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail3">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Alur penyusunan naskah riset teknologi informasi, struktur penulisan latar belakang, metode pengolahan data, serta tips lolos publikasi jurnal.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6 col-sm-12 workshop-card ekonomi">
+                <div class="card h-100 border-0 shadow-sm custom-card">
+                    <img src="assets/workshop_kewirausahaan.jfif" class="card-img-top" alt="Workshop Kewirausahaan">
+                    <div class="card-body">
+                        <span class="badge bg-secondary text-white mb-2">Ekonomi</span>
+                        <h5 class="card-title fw-bold">Kewirausahaan</h5>
+                        <ul class="list-group list-group-flush small my-3">
+                            <li class="list-group-item px-0 text-secondary"><strong>Tanggal:</strong> 06 Juni 2026</li>
+                            <li class="list-group-item px-0 text-secondary"><strong>Kuota:</strong> 20 peserta</li>
+                        </ul>
+                        <button class="btn btn-sm btn-primary text-white text-detail-btn" data-bs-toggle="collapse" data-bs-target="#detail4">Detail</button>
+                        <a href="pendaftaran.html?workshop=kewirausahaan" class="btn btn-sm btn-success">Daftar</a>
+                        <div class="collapse mt-3" id="detail4">
+                            <div class="card card-body bg-light text-secondary border-0 p-3 small">
+                                Menyusun model bisnis digital startup (Lean Canvas), validasi target pasar, strategi penentuan harga jual, serta teknik eksekusi pemasaran digital awal.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 small">&copy; 2026 Portal Workshop Kampus. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

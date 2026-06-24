@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Form - Portal Workshop Kampus</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Workshop Kampus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kegiatan.html">Kegiatan</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="pendaftaran.html">Pendaftaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Beranda</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Pendaftaran</li>
+            </ol>
+        </nav>
+    </div>
+
+    <main class="container pb-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-8 col-md-12">
+                <h2 class="fw-bold text-dark">Form Pendaftaran Workshop</h2>
+                <p class="text-muted mb-4">Isilah data dengan benar. Data hanya akan diproses sebagai simulasi client-side di dalam browser.</p>
+
+                <form id="workshopForm" class="row g-3 needs-validation" novalidate>
+                    <div class="col-md-6">
+                        <label for="inputNama" class="form-label fw-semibold">Nama Lengkap <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="inputNama" required placeholder="Contoh: Nurul">
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <label for="inputNIM" class="form-label fw-semibold">NIM <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="inputNIM" required maxlength="13" placeholder="Masukkan NIM Anda">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="inputEmail" class="form-label fw-semibold">Email <span class="text-danger">*</span></label>
+                        <input type="email" class="form-control" id="inputEmail" required placeholder="nama@email.com">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="inputTelp" class="form-label fw-semibold">Nomor Telepon</label>
+                        <input type="tel" class="form-control" id="inputTelp" maxlength="13" placeholder="08xxxxxxxxxx">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="selectWorkshop" class="form-label fw-semibold">Pilihan Workshop <span class="text-danger">*</span></label>
+                        <select id="selectWorkshop" class="form-select" required>
+                            <option value="biointech">Bio In Tech — Rp 35.000</option>
+                            <option value="gamedevelopment">Game Development — Rp 40.000</option>
+                            <option value="karyatulis">Karya Tulis Ilmiah — Rp 30.000</option>
+                            <option value="kewirausahaan">Kewirausahaan — Rp 35.000</option>
+                            <option value="publicspeaking">Public Speaking — Rp 30.000</option>
+                            <option value="iot">Internet Of Thing — Rp 45.000</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="selectKategori" class="form-label fw-semibold">Kategori Peserta <span class="text-danger">*</span></label>
+                        <select id="selectKategori" class="form-select" required>
+                            <option value="mahasiswa" selected>Mahasiswa (Diskon 20%)</option>
+                            <option value="pelajar">Pelajar (Diskon 10%)</option>
+                            <option value="umum">Umum (Tidak Ada Diskon)</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label fw-semibold d-block">Fasilitas Tambahan</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input facility-checkbox" type="checkbox" id="checkSertifikat" value="20000">
+                            <label class="form-check-label" for="checkSertifikat">Sertifikat cetak (+Rp 20.000)</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input facility-checkbox" type="checkbox" id="checkKonsumsi" value="25000">
+                            <label class="form-check-label" for="checkKonsumsi">Paket konsumsi (+Rp 25.000)</label>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="textCatatan" class="form-label fw-semibold">Catatan</label>
+                        <textarea class="form-control" id="textCatatan" rows="3" placeholder="Tuliskan kebutuhan khusus jika ada..."></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="checkSetuju" required>
+                            <label class="form-check-label small" for="checkSetuju">
+                                Saya menyetujui seluruh ketentuan pendaftaran workshop.
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="col-12 mt-4">
+                        <button type="submit" class="btn btn-primary px-4 text-white fw-semibold me-2">Proses Pendaftaran</button>
+                        <button type="reset" id="btnReset" class="btn btn-outline-secondary px-4">Reset</button>
+                    </div>
+                </form>
+
+                <div id="summaryBox" class="mt-5 p-4 bg-white border rounded shadow-sm" style="display: none;">
+                    <h4 class="fw-bold text-success mb-3">Pendaftaran Berhasil!</h4>
+                    <hr>
+                    <div class="row g-2 small text-dark">
+                        <div class="col-sm-4 fw-semibold">Nama Lengkap:</div>
+                        <div class="col-sm-8" id="resNama">-</div>
+                        
+                        <div class="col-sm-4 fw-semibold">NIM:</div>
+                        <div class="col-sm-8" id="resNIM">-</div>
+                        
+                        <div class="col-sm-4 fw-semibold">Email:</div>
+                        <div class="col-sm-8" id="resEmail">-</div>
+                        
+                        <div class="col-sm-4 fw-semibold">Workshop Terpilih:</div>
+                        <div class="col-sm-8" id="resWorkshop">-</div>
+
+                        <div class="col-sm-4 fw-semibold">Fasilitas Tambahan:</div>
+                        <div class="col-sm-8" id="resFasilitas">-</div>
+                        
+                        <div class="col-sm-4 fw-bold mt-2 pt-2 border-top text-primary h5">Total Biaya:</div>
+                        <div class="col-sm-8 mt-2 pt-2 border-top text-primary h5 fw-bold" id="resTotal">Rp 0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12">
+                <div class="card border-0 shadow-sm sticky-md-top bg-light p-4" style="top: 90px;">
+                    <h5 class="fw-bold text-dark mb-2">Ringkasan Biaya</h5>
+                    <p class="text-muted small">Biaya berubah otomatis berdasarkan workshop, kategori peserta, dan fasilitas.</p>
+                    <div class="py-3 border-top border-bottom my-2">
+                        <span class="d-block text-secondary small">Total Pembayaran:</span>
+                        <h2 class="fw-bold text-primary mb-0 mt-1" id="liveTotalPrice">Rp 0</h2>
+                    </div>
+                    <p class="text-warning-emphasis bg-warning-subtle p-2 rounded small mb-0 mt-2 text-center border border-warning-subtle">
+                        Mahasiswa mendapat diskon 20%, sedangkan pelajar mendapat diskon 10%
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 small">&copy; 2026 Portal Workshop Kampus. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
